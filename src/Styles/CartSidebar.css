@@ -1,0 +1,59 @@
+.cart-sidebar {
+  position: fixed;
+  top: 0;
+  right: -350px;
+
+  width: 350px;
+  height: 100%;
+
+  padding: 20px;
+  background: #ffffff;
+
+  box-shadow: -2px 0 8px rgba(0, 0, 0, 0.2);
+  transition: right 0.3s ease;
+
+  overflow-y: auto;
+}
+
+/* Sidebar open state */
+.cart-sidebar.open {
+  right: 0;
+}
+
+/* Cart Item */
+.cart-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+
+  border-bottom: 1px solid #eee;
+}
+
+/* Quantity Buttons */
+.quantity-controls {
+  display: flex;
+  align-items: center;
+}
+
+.quantity-controls button {
+  margin: 0 5px;
+  padding: 3px 8px;
+  cursor: pointer;
+}
+
+/* Remove Button */
+.remove-btn {
+  background: none;
+  border: none;
+  color: red;
+  cursor: pointer;
+}
+
+/* Total Section */
+.cart-total {
+  margin-top: 20px;
+  font-weight: bold;
+}
