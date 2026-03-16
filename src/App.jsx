@@ -1,3 +1,4 @@
+// 
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Header from "./components/Header";
 import HomePage from "./components/HomePage";
@@ -18,6 +19,7 @@ function App() {
         <Route path="/category/:category" element={<CategoryPage />} />
         <Route path="/cart" element={<CartPage />} />
       </Routes>
+      
 
     </BrowserRouter>
   );
